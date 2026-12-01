@@ -13,7 +13,7 @@ img {
 }
 
 body{ 
-    background-color: #4F7150;
+    background-color: #186834;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -36,7 +36,11 @@ body{
     
 }
 
+
+
+/* mise en forme de l'entete du site */
 /* le logo*/
+
 
 
 .logo {
@@ -53,7 +57,7 @@ margin: 14px 7px;
 
 
 .navigation{
-position: absolute;
+    position: relative;
 width: 1243px;
 height: 71px;
 left: 159px;
@@ -86,10 +90,11 @@ line-height: 29px;
 }
 
 
+
 /* Texte de presentation du travail*/
 
 .presentation{
-    padding: 200px 20px;
+    margin: 120px 10px;
 }
 
 .presentation-texte{
@@ -125,6 +130,43 @@ line-height: 29px;
   color: #fff;
  margin-top: 100px;
 }
+
+
+/* mise en forme du menu*/
+
+.menu{
+    margin: 100px 14px;
+
+}
+
+.bandeau{
+
+font-family: 'Inter';
+margin-bottom: 40px;
+}
+
+.grille-menu{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+      gap: 24px 40px;
+      list-style: none;
+}
+
+.carte-menu {
+      color: white;
+  text-decoration: none;
+
+}
+
+.carte-menu figcaption{
+    padding-top: 8px;
+}
+
+.carte-menu:hover img {
+  transform: translateY(-6px);
+}
+
+
 
 
 
