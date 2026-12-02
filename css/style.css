@@ -226,6 +226,50 @@ display: inline-block;
 
 
 
+/* Mise en page téléphone */
+
+
+@media (max-width: 600px) {
+  .navigation {
+    width: 100%;
+    height: auto;
+    left: 0;
+    top: 0;
+  }
+
+  .navigation ul {
+    gap: 5px;
+  }
+
+  .navigation a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .grille-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .presentation,
+  .menu,
+  .detail-etape {
+    margin: 30px 15px;
+  }
+
+  .presentation-texte h1,
+  .detail-etape h1 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+}
+
+
+
+
+
+
+
+
 
 
 
