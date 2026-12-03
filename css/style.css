@@ -90,7 +90,7 @@ font-size: 24px;
 line-height: 29px;
 }
 
-/* survole de la bare de navigation*/
+/* survole des liens de la bare de navigation*/
 
 
 .navigation a:hover { background:#02542D; border-radius: 50px;
@@ -98,7 +98,7 @@ line-height: 29px;
 
 
 
-/* Texte de presentation du travail*/
+/* Texte de presentation du travail dans l'accueil */
 
 .presentation{
     margin: 120px 10px;
@@ -173,10 +173,16 @@ margin-bottom: 40px;
   transform: translateY(-6px);
 }
 
+/* mise en forme des pages de chaque étape de la pépinière */
+
+
+
 .detail-etape{
     margin: 120px 100px;
 
+
 }
+
 
 .detail-etape h1 {
     text-align: center;
