@@ -2,11 +2,11 @@
 
 Site web statique et interactif qui explique, étape par étape, comment réaliser une pépinière et préparer la mise en place d'une culture vivrière. Il a été conçu comme outil pédagogique pour un stand de salon de vulgarisation sur l'agriculture.
 
-# Présentation
+## Présentation
 
 Les visiteurs du stand découvrent les 6 étapes de la conduite d'une pépinière grâce à des images, de petits textes explicatifs et des capsules vidéo de 40 secondes maximum.
 
-# Les 6 étapes présentées
+## Les 6 étapes présentées
 
 N°	Étape	Contenu
 1	Choisir et aménager le site	Choix du site, défrichement et nettoyage, protection (clôture, ombrière), désinfection du sol
@@ -16,7 +16,7 @@ N°	Étape	Contenu
 5	Sevrage	Ouverture de l'ombrière, réduction de l'arrosage, endurcissement
 6	Repiquage	Extraction et tri, mise en place, arrosage de reprise, ombrage temporaire
 
-# Fonctionnalités
+## Fonctionnalités
 
 •	Page d'accueil simple qui présente le projet et son intérêt.
 •	Menu statique avec des liens vers les 6 étapes (cartes image cliquables et frise des étapes).
@@ -26,14 +26,14 @@ N°	Étape	Contenu
 •	Animations CSS (survol des cartes et des boutons, transitions).
 •	Design adaptatif : la mise en page passe en une colonne sur téléphone.
 
-# Technologies
+## Technologies
 
 •	HTML5 avec balises sémantiques (header, nav, main, section, article, footer)
 •	CSS3 (flexbox, grid, transitions, media queries)
 •	JavaScript pour la manipulation du DOM
 •	Aucun framework
 
-# Structure du projet
+## Structure du projet
 
 plant-digital-nursery/
 ├── index.html              # Page d'accueil
@@ -50,17 +50,17 @@ plant-digital-nursery/
 ├── videos/                 # Capsules vidéo des 6 étapes (40 s max)
 └── README.md
 
-# Lancer le projet
+## Lancer le projet
 
 Aucune installation n'est nécessaire.
 1.	Télécharger ou cloner le dépôt
 2.	Ouvrir index.html dans un navigateur (double-clic), ou utiliser l'extension Live Server de VS Code.
 
-# Maquette
+## Maquette
 
-Maquette réalisée sur Figma : https://www.figma.com/design/OxyvQpAewJulc7D7ifZg4D/plant-digital-nursery?node-id=0-1&t=gMDrhVOg8brE7lM8-1
+Maquette réalisée sur Figma : https://www.figma.com/proto/OxyvQpAewJulc7D7ifZg4D/plant-digital-nursery?node-id=0-1&t=gMDrhVOg8brE7lM8-1
 
-# Auteur
+## Auteur
 
 •	Nom : Kambou Roméo Xavier
 •	GitHub : kambouXavier/plant-digital-nursery
